@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">app-galeria-fotos</string>
+    <string name="txtFotosCompartir">Tomar fotos y compartir</string>
+    <string name="txttomarfoto">Tomar Foto</string>
+    <string name="textcompartirfoto">Compartir Foto\n</string>
+</resources>
