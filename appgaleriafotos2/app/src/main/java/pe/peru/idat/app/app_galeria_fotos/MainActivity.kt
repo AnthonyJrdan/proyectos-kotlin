@@ -7,10 +7,19 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import pe.peru.idat.app.app_galeria_fotos.databinding.ActivityMainBinding
+import java.io.File
 
 class MainActivity : AppCompatActivity(), View.OnClickListener {
 
     private lateinit var binding: ActivityMainBinding
+    private var archivoFoto : File? = null
+    private var rutaArchivoActual = ""
+
+
+    companion object{
+        private val FILE_PROVIDER_AUTHORITY = ""
+        private val MIME_JPG = "image/jpeg"
+    }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
